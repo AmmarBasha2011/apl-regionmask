@@ -1,20 +1,20 @@
 {
-  "name": "regionmask",
-  "package": "regionmask",
-  "version": "1.0.0",
-  "title": "مكتبة regionmask — مكتبة regionmask للغة APL للغة APL",
-  "description": "مكتبة regionmask للغة APL. كلمات عربية للغة APL تلف حزمة regionmask.",
-  "entry": "regionmask_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "regionmask"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "regionmask"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-regionmask"
+ "name": "regionmask",
+ "package": "regionmask",
+ "version": "1.0.0",
+ "title": "مكتبة regionmask للغة APL",
+ "description": "مكتبة regionmask للغة APL. كلمات عربية للغة APL تلف حزمة regionmask.",
+ "entry": "regionmask_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "regionmask"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "regionmask"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-regionmask"
 }
