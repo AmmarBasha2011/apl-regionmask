@@ -3,7 +3,7 @@
  "package": "regionmask",
  "version": "1.0.0",
  "title": "مكتبة regionmask للغة APL",
- "description": "مكتبة regionmask للغة APL. كلمات عربية للغة APL تلف حزمة regionmask.",
+ "description": "بناء أقنعة للمناطق الجغرافية على الشبكات بأسماء عربية: التنسيق والرسم.",
  "entry": "regionmask_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
